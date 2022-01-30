@@ -1,3 +1,5 @@
+### CARGO MUST BE INSTALLED
+
 tl;dr
 
 `git clone https://github.com/L-Developer/pride-cli.git`
